@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Kumar | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="top-nav-wrap">
+    <div class="container top-nav">
+      <a class="brand" href="#about-panel" data-section="about">
+        <img src="assets/logo-ak.png" alt="Aditya Kumar logo" class="brand-logo" />
+        <span>ADITYA KUMAR</span>
+      </a>
+      <nav>
+        <a href="#about-panel" data-section="about" class="nav-link active">About Me</a>
+        <a href="#skills" data-section="skills" class="nav-link">My Skills</a>
+        <a href="#projects" data-section="projects" class="nav-link">My Projects</a>
+        <a href="#contact" data-section="contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="heroSection">
+    <div class="container hero-split" id="home">
+      <div class="hero-left">
+        <p class="hero-chip">Who Am I</p>
+        <h1>I'm <span>Aditya Kumar</span></h1>
+        <p class="subtitle">Software Developer Focused on Real-World Solutions</p>
+        <p class="summary">
+          Software developer in the making, focused on building scalable and performance-driven applications using modern technologies.
+          Continuously learning, building real-world projects, and seeking opportunities to contribute and grow as a software developer.
+        </p>
+        <div class="hero-actions">
+          <a class="cta" href="#contact" data-section="contact">Hire Me</a>
+          <a class="cta secondary" href="#projects" data-section="projects">See Projects</a>
+          <a class="cta secondary" href="assets/aditya-kumar-cv.docx" download>Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="profile-ring">
+          <div class="profile-core">
+            <img src="assets/profile.jpeg" alt="Aditya Kumar profile photo" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="detail-grid">
+      <section class="card section-panel active" id="about-panel" data-panel="about">
+        <h2>About Me</h2>
+        <p class="about-text">
+          Hello! I am Aditya Kumar from Siwan, Bihar. I am an MCA student with strong interest in software development,
+          problem solving, and building practical applications. I enjoy learning new technologies and turning ideas into
+          useful digital solutions.
+        </p>
+        <ul>
+          <li><strong>Current Focus:</strong> Improving DSA and real-world project development.</li>
+          <li><strong>Career Goal:</strong> Entry-level Software Developer role in a growth-focused tech team.</li>
+          <li><strong>Strength:</strong> Fast learner with strong team collaboration and consistent execution.</li>
+          <li><strong>DOB:</strong> 06-02-2005</li>
+        </ul>
+
+        <h2>Education</h2>
+        <ul>
+          <li>
+            <strong>Master of Computer Application (MCA)</strong><br />
+            IILM University, Greater Noida, UP (2025 - 2027)
+          </li>
+          <li>
+            <strong>Bachelor of Computer Applications (BCA)</strong><br />
+            Patliputra University (RKD College), Patna (2022 - 2025) - 70%
+          </li>
+        </ul>
+      </section>
+
+      <section class="card section-panel" id="skills" data-panel="skills">
+        <div class="skills-head">
+          <p class="skills-kicker">My Skills</p>
+          <h2>Programming Languages and Core Strengths</h2>
+        </div>
+
+        <div class="skills-tabs" aria-label="Skills Categories">
+          <button type="button" class="skills-tab" data-skills-tab="frontend">Frontend</button>
+          <button type="button" class="skills-tab" data-skills-tab="backend">Backend</button>
+          <button type="button" class="skills-tab active" data-skills-tab="programming">Programming Languages</button>
+          <button type="button" class="skills-tab" data-skills-tab="concepts">Concepts and Tools</button>
+        </div>
+
+        <div class="skills-panes">
+          <div class="skills-pane" data-skills-pane="frontend">
+            <article class="skills-board">
+              <h3 class="skills-board-title"><span class="skill-symbol">🖥️</span> Frontend Development</h3>
+              <div class="lang-grid">
+                <article class="lang-card"><span class="lang-icon">🌐</span><p>HTML</p></article>
+                <article class="lang-card"><span class="lang-icon">🎨</span><p>CSS</p></article>
+                <article class="lang-card"><span class="lang-icon">JS</span><p>JavaScript</p></article>
+                <article class="lang-card"><span class="lang-icon">R</span><p>Responsive UI</p></article>
+              </div>
+            </article>
+          </div>
+
+          <div class="skills-pane" data-skills-pane="backend">
+            <article class="skills-board">
+              <h3 class="skills-board-title"><span class="skill-symbol">🗄️</span> Backend and Databases</h3>
+              <div class="lang-grid">
+                <article class="lang-card"><span class="lang-icon">☕</span><p>Java</p></article>
+                <article class="lang-card"><span class="lang-icon">🐍</span><p>Python</p></article>
+                <article class="lang-card"><span class="lang-icon">SQL</span><p>MySQL</p></article>
+                <article class="lang-card"><span class="lang-icon">DB</span><p>Oracle DB</p></article>
+              </div>
+            </article>
+          </div>
+
+          <div class="skills-pane active" data-skills-pane="programming">
+            <article class="skills-board">
+              <h3 class="skills-board-title"><span class="skill-symbol">&lt;/&gt;</span> Programming Languages</h3>
+              <div class="lang-grid">
+                <article class="lang-card"><span class="lang-icon">C</span><p>C</p></article>
+                <article class="lang-card"><span class="lang-icon">C++</span><p>C++</p></article>
+                <article class="lang-card"><span class="lang-icon">☕</span><p>Java</p></article>
+                <article class="lang-card"><span class="lang-icon">🐍</span><p>Python</p></article>
+                <article class="lang-card"><span class="lang-icon">🌐</span><p>HTML</p></article>
+                <article class="lang-card"><span class="lang-icon">🎨</span><p>CSS</p></article>
+                <article class="lang-card"><span class="lang-icon">JS</span><p>JavaScript</p></article>
+              </div>
+            </article>
+          </div>
+
+          <div class="skills-pane" data-skills-pane="concepts">
+            <div class="skills-info-grid">
+              <article class="skills-info-card">
+                <h3><span class="skills-title-icon">🧰</span>Technical Skills</h3>
+                <ul class="skill-list">
+                  <li><span class="skill-symbol">🌐</span><strong>Web:</strong> HTML, CSS, JavaScript</li>
+                  <li><span class="skill-symbol">🛠️</span><strong>Tools:</strong> Git, GitHub, VS Code</li>
+                  <li><span class="skill-symbol">💻</span><strong>OS:</strong> Windows, Linux</li>
+                  <li><span class="skill-symbol">🧠</span><strong>Concepts:</strong> OOP, Data Structures, DBMS, OS, Computer Networks</li>
+                </ul>
+              </article>
+
+              <article class="skills-info-card">
+                <h3><span class="skills-title-icon">✨</span>Soft Skills</h3>
+                <ul class="skill-list">
+                  <li><span class="skill-symbol">🧩</span>Problem Solving</li>
+                  <li><span class="skill-symbol">🤝</span>Team Collaboration</li>
+                  <li><span class="skill-symbol">⏱️</span>Time Management</li>
+                  <li><span class="skill-symbol">💬</span>Communication</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section-panel" id="projects" data-panel="projects">
+        <h2>Projects</h2>
+        <ul class="project-list">
+          <li>
+            <span class="project-symbol">📌</span>
+            <div class="project-content">
+              <strong class="project-title">Pathology Management System</strong>
+              <p class="project-tools"><span class="project-tools-symbol">🛠️</span>Tools: Visual Basic, Oracle, MySQL</p>
+            </div>
+          </li>
+          <li>
+            <span class="project-symbol">🌦️</span>
+            <div class="project-content">
+              <strong class="project-title">Weather Prediction</strong>
+              <p class="project-tools"><span class="project-tools-symbol">🛠️</span>Tools: Python, HTML, CSS, JavaScript, MySQL</p>
+            </div>
+          </li>
+        </ul>
+
+        <h2>Certifications</h2>
+        <ul class="project-list cert-list">
+          <li>
+            <span class="project-symbol">🏅</span>
+            <div class="cert-content">
+              <a class="cert-link" href="assets/certifications/research-methodology.pdf" target="_blank" rel="noreferrer">Market Research &amp; Research Methodology - Infosys</a>
+              <iframe class="cert-preview" src="assets/certifications/research-methodology.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Research Methodology Certificate Preview" loading="lazy"></iframe>
+            </div>
+          </li>
+          <li>
+            <span class="project-symbol">🤖</span>
+            <div class="cert-content">
+              <a class="cert-link" href="assets/certifications/microsoft-certification.pdf" target="_blank" rel="noreferrer">AI Prompt Engineering - Microsoft &amp; Reliance Digital</a>
+              <iframe class="cert-preview" src="assets/certifications/microsoft-certification.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Microsoft Certification Preview" loading="lazy"></iframe>
+            </div>
+          </li>
+          <li>
+            <span class="project-symbol">📜</span>
+            <div class="cert-content">
+              <a class="cert-link" href="assets/certifications/c-language-certification.pdf" target="_blank" rel="noreferrer">C Language - Infosys</a>
+              <iframe class="cert-preview" src="assets/certifications/c-language-certification.pdf#toolbar=0&navpanes=0&scrollbar=0" title="C Language Certificate Preview" loading="lazy"></iframe>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card section-panel" id="contact" data-panel="contact">
+        <h2>Contact</h2>
+        <div class="contact-row">
+          <a href="tel:+917070200589"><span class="contact-icon" aria-hidden="true">📞</span>+91 7070200589</a>
+          <a href="mailto:aadidelhi7070@gmail.com"><span class="contact-icon" aria-hidden="true">✉️</span>aadidelhi7070@gmail.com</a>
+          <span><span class="contact-icon" aria-hidden="true">📍</span>Siwan, Bihar</span>
+        </div>
+        <div class="link-row">
+          <a href="https://www.linkedin.com/in/aditya-kumar-033294372?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bpaf0oXK%2FRLmbiaF17UfU8w%3D%3D" target="_blank" rel="noreferrer"><span class="contact-icon" aria-hidden="true">in</span>LinkedIn</a>
+          <a href="https://github.com/ImAditya31" target="_blank" rel="noreferrer"><span class="contact-icon" aria-hidden="true">GH</span>GitHub</a>
+          <a href="assets/aditya-kumar-cv.docx" download><span class="contact-icon" aria-hidden="true">CV</span>Download CV</a>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sectionTriggers = document.querySelectorAll('[data-section]');
+    const panels = document.querySelectorAll('.section-panel');
+    const neonTargets = document.querySelectorAll('.nav-link, .cta, .contact-row a, .link-row a');
+    const cursorGlow = document.querySelector('.cursor-glow');
+    const heroSection = document.querySelector('#heroSection');
+    const skillsTabs = document.querySelectorAll('.skills-tab[data-skills-tab]');
+    const skillsPanes = document.querySelectorAll('.skills-pane[data-skills-pane]');
+
+    sectionTriggers.forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        const target = link.getAttribute('data-section');
+
+        navLinks.forEach((item) => item.classList.remove('active'));
+        const matchedNav = document.querySelector(`.nav-link[data-section="${target}"]`);
+        if (matchedNav) {
+          matchedNav.classList.add('active');
+        }
+
+        panels.forEach((panel) => {
+          panel.classList.toggle('active', panel.getAttribute('data-panel') === target);
+        });
+
+        if (heroSection) {
+          heroSection.classList.toggle('hidden', target !== 'about');
+        }
+
+        const targetBlock = target === 'about' ? document.querySelector('.hero') : document.querySelector('.detail-grid');
+        targetBlock?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    neonTargets.forEach((item) => {
+      item.addEventListener('click', () => {
+        item.classList.remove('neon-click');
+        void item.offsetWidth;
+        item.classList.add('neon-click');
+      });
+    });
+
+    skillsTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const selected = tab.getAttribute('data-skills-tab');
+
+        skillsTabs.forEach((item) => {
+          item.classList.toggle('active', item === tab);
+        });
+
+        skillsPanes.forEach((pane) => {
+          pane.classList.toggle('active', pane.getAttribute('data-skills-pane') === selected);
+        });
+      });
+    });
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (cursorGlow && !prefersReducedMotion) {
+      let mouseX = window.innerWidth / 2;
+      let mouseY = window.innerHeight / 2;
+      let glowX = mouseX;
+      let glowY = mouseY;
+
+      window.addEventListener('mousemove', (event) => {
+        mouseX = event.clientX;
+        mouseY = event.clientY;
+      });
+
+      function animateGlow() {
+        glowX += (mouseX - glowX) * 0.12;
+        glowY += (mouseY - glowY) * 0.12;
+        cursorGlow.style.transform = `translate(${glowX}px, ${glowY}px) translate(-50%, -50%)`;
+        requestAnimationFrame(animateGlow);
+      }
+
+      animateGlow();
+    }
+  </script>
+</body>
+</html>
